@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gleiches Geld, andere Reihenfolge</title>
+<meta name="description" content="Zwei Berliner Bezirke wollen 406 öffentliche Gebäude sanieren. Was ändert sich, wenn man nur die Reihenfolge tauscht?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#finder" data-t="skip"></a>
+<noscript><p class="wrap">Diese Seite braucht JavaScript. / This page needs JavaScript. <a href="data/buildings.csv">CSV</a></p></noscript>
+<main>
+<div class="night">
+<header class="wrap top">
+  <p class="place" data-t="place"></p>
+  <button id="lang" type="button"></button>
+</header>
+<section class="wrap hero" id="maps" aria-labelledby="h-title">
+  <h1 id="h-title" data-t="title"></h1>
+  <p class="lead" data-t="lead"></p>
+  <div class="time" role="group" data-label="timeLabel">
+    <button type="button" id="play"></button>
+    <div id="years"></div>
+  </div>
+  <div class="pair-maps">
+    <figure><figcaption><span data-t="dPlan"></span><b id="nPlan"></b></figcaption><svg id="mapPlan" role="img"></svg></figure>
+    <figure><figcaption><span data-t="dMine"></span><b id="nMine"></b></figcaption><svg id="mapMine" role="img"></svg></figure>
+  </div>
+  <p class="diff" id="diff" role="status"></p>
+  <ul class="legend" id="mapLegend">
+    <li><i class="dot on"></i><span data-t="lgOn"></span></li>
+    <li><i class="dot part"></i><span data-t="lgPart"></span></li>
+    <li><i class="dot off"></i><span data-t="lgOff"></span></li>
+    <li data-t="lgSize"></li>
+  </ul>
+</section>
+</div>
+<section class="wrap" aria-labelledby="h-why">
+  <h2 id="h-why" data-t="whyTitle"></h2>
+  <div class="text" id="why"></div>
+</section>
+
+<section class="wrap" id="finder" aria-labelledby="h-find">
+  <h2 id="h-find" data-t="findTitle"></h2>
+  <p class="text" data-t="findText"></p>
+  <div class="find"><label for="school" data-t="findLabel"></label><input id="school" type="search" autocomplete="off" aria-controls="hits"></div>
+  <ul id="hits" hidden></ul>
+  <p class="small" id="hitCount" role="status"></p>
+  <div id="card"></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-swap">
+  <h2 id="h-swap" data-t="swapTitle"></h2>
+  <p class="text" data-t="swapText"></p>
+  <div id="swap"></div>
+  <p class="text" data-t="swapWhy"></p>
+</section>
+
+<section class="wrap" id="tool" aria-labelledby="h-play">
+  <h2 id="h-play" data-t="playTitle"></h2>
+  <p class="text" data-t="playText"></p>
+  <form class="controls" id="controls">
+    <fieldset><legend data-t="districtLegend"></legend><div id="districts"></div></fieldset>
+    <fieldset><legend data-t="orderLegend"></legend>
+      <label><input type="radio" name="order" value="plan"><span data-t="oPlan"></span></label>
+      <label><input type="radio" name="order" value="value" checked><span data-t="oValue"></span></label>
+      <label><input type="radio" name="order" value="saving"><span data-t="oSaving"></span></label>
+      <label><input type="radio" name="order" value="cheap"><span data-t="oCheap"></span></label>
+    </fieldset>
+    <fieldset id="rules"><legend data-t="ruleLegend"></legend>
+      <label><input type="checkbox" name="together" checked><span data-t="rTogether"></span></label>
+      <label><input type="checkbox" name="fixed" checked><span data-t="rFixed"></span></label>
+      <label><input type="checkbox" name="energyOnly"><span data-t="rEnergy"></span></label>
+      <label><input type="checkbox" name="cap"><span data-t="rCap"></span></label>
+      <label><input type="checkbox" name="listedLast"><span data-t="rListed"></span></label>
+    </fieldset>
+  </form>
+  <p class="result" id="result" role="status"></p>
+  <figure class="panel">
+    <figcaption><strong data-t="stripTitle"></strong> <span data-t="stripText"></span></figcaption>
+    <div class="scroll" tabindex="0" role="group" data-label="stripLabel"><div id="strips"></div></div>
+    <div class="legend"><span><i class="k first"></i><span data-t="lgFirst"></span></span><span><i class="k rest"></i><span data-t="lgRest"></span></span></div>
+  </figure>
+  <figure class="panel">
+    <figcaption><strong data-t="barsTitle"></strong> <span data-t="barsText"></span></figcaption>
+    <div class="legend"><span><i class="k plan"></i><span data-t="lgPlan"></span></span><span><i class="k first"></i><span data-t="lgMine"></span></span></div>
+    <div id="bars"></div>
+  </figure>
+  <details id="listBox"><summary data-t="listTitle"></summary>
+  <p class="text" data-t="listText"></p>
+  <div class="find"><label for="q" data-t="search"></label><input id="q" type="search" autocomplete="off"><button type="button" id="reset" data-t="reset"></button></div>
+  <div class="scroll" tabindex="0" role="group" data-label="listTitle"><table id="list"></table></div>
+  <p><button type="button" id="more"></button></p>
+  </details>
+  <details id="doubtBox"><summary data-t="doubtTitle"></summary>
+  <p class="text" data-t="doubtText"></p>
+  <div class="slider"><label for="spread" data-t="spread"></label><input id="spread" type="range" min="0" max="50" step="10" value="30"><output id="spreadOut" for="spread"></output></div>
+  <p class="result" id="doubt" role="status"></p>
+  </details>
+</section>
+
+<section class="wrap" aria-labelledby="h-meter">
+  <h2 id="h-meter" data-t="meterTitle"></h2>
+  <p class="text" data-t="meterText"></p>
+  <figure class="panel"><div class="scroll" tabindex="0" role="group" data-label="scatterLabel"><div id="scatter"></div></div>
+    <div class="legend"><span><i class="dot over"></i><span data-t="lgOver"></span></span><span><i class="dot under"></i><span data-t="lgUnder"></span></span></div>
+    <details><summary data-t="meterTable"></summary><div class="scroll" tabindex="0" role="group" data-label="meterTable"><table id="meter"></table></div></details>
+  </figure>
+  <p class="text" data-t="meterNote"></p>
+  <h3 data-t="slipTitle"></h3>
+  <p class="text" data-t="slipText"></p>
+</section>
+
+<section class="wrap" aria-labelledby="h-twelve">
+  <h2 id="h-twelve" data-t="twelveTitle"></h2>
+  <p class="text" data-t="twelveText"></p>
+  <div class="twelve"><svg id="berlin" role="img"></svg><div class="scroll" tabindex="0" role="group" data-label="twelveTitle"><table id="open"></table></div></div>
+  <p class="small" data-t="twelveNote"></p>
+</section>
+
+<section class="wrap" id="own" aria-labelledby="h-own">
+  <h2 id="h-own" data-t="ownTitle"></h2>
+  <p class="text" data-t="ownText"></p>
+  <p><label class="file"><span data-t="ownButton"></span><input type="file" id="file" accept=".csv,text/csv"></label> <a href="data/vorlage.csv" download data-t="ownTemplate"></a></p>
+  <p id="fileMsg" role="status"></p>
+</section>
+
+<section class="wrap" aria-labelledby="h-limits">
+  <h2 id="h-limits" data-t="limitsTitle"></h2>
+  <ul class="text" id="limits"></ul>
+</section>
+
+<section class="wrap" aria-labelledby="h-method">
+  <h2 id="h-method" data-t="methodTitle"></h2>
+  <div class="text" id="method"></div>
+</section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<div id="tip" role="tooltip" hidden></div>
+<script src="data/data.js"></script>
+<script src="model.js"></script>
+<script src="texts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
