@@ -1,0 +1,5 @@
+district,plan_row,address,place,building,period,listed,area_m2,saving_mwh_per_year,cost_total_eur,cost_energy_works_eur,cost_complete
+Musterbezirk,1,Musterstr. 1,Muster-Grundschule,Schulgebäude,2026-2030,False,4000,400,6000000,3000000,True
+Musterbezirk,2,Musterstr. 1,Muster-Grundschule,Sporthalle,2031-2035,False,900,150,1500000,900000,True
+Musterbezirk,3,Beispielweg 5,,Bibliothek,2031-2035,True,1200,300,2000000,1200000,True
+Musterbezirk,4,Beispielweg 9,,Rathaus,2026-2030,True,8000,350,9000000,4000000,True

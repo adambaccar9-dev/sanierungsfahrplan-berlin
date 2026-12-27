@@ -1,0 +1,407 @@
+district,plan_row,address,place,building,period,listed,area_m2,saving_mwh_per_year,cost_total_eur,cost_energy_works_eur,cost_complete
+Lichtenberg,1,Möllendorffstr. 6,,Bürogebäude,2021-2025,True,3383.1,278.663,4500000,2250000,True
+Lichtenberg,2,Sewanstr. 43,Grundschule am Tränkegraben,Gebäude,2026-2030,False,3585.8,324.568,2350000,1175000,True
+Lichtenberg,3,Schulze-Boysen Str. 12-20,Mildred-Harnack-Schule,Schule (Geb. A),2026-2030,False,2663.3,191.837,7300000,3650000,True
+Lichtenberg,42,Schulze-Boysen Str. 12-20,Mildred-Harnack-Schule,Schule (Geb. C),2031-2035,True,4088.1,172.302,2225000,1112500,True
+Lichtenberg,55,Schulze-Boysen Str. 12-20,Mildred-Harnack-Schule,Schule (Geb. B),2031-2035,True,261.2,44.275,225000,112500,True
+Lichtenberg,105,Schulze-Boysen Str. 12-20,Mildred-Harnack-Schule,Sporthalle (Geb. D),2036-2040,False,1379.2,38.221,875000,437500,True
+Lichtenberg,4,Sewanstr. 223,Schule-am-Tierpark (Integrierte Sekundarschule),Schule (Geb. A),2026-2030,False,2713.1,41.315,1200000,600000,True
+Lichtenberg,99,Sewanstr. 223,Schule-am-Tierpark (Integrierte Sekundarschule),Sporthalle (Geb. C),2036-2040,False,799.2,36.823,675000,337500,True
+Lichtenberg,163,Sewanstr. 223,Schule-am-Tierpark (Integrierte Sekundarschule),MUR (Geb. B),2041-2045,False,946.1,13.568,500000,250000,True
+Lichtenberg,5,Gensinger Str. 105,,Gebäude,2026-2030,False,353.1,14.124,850000,425000,True
+Lichtenberg,6,Rhinstr. 127a,,Sporthalle,2026-2030,False,1399.7,28.974,1800000,900000,True
+Lichtenberg,7,Randowstr. 45,,Schule (Geb. A),2026-2030,False,2742.7,45.776,2637500,1962500,True
+Lichtenberg,175,Randowstr. 45,,Sporthalle (Geb. B),2041-2045,False,884.7,21.578,1587500,675000,True
+Lichtenberg,8,Trautenauerstr. 40 (19),,Schule,2026-2030,False,322.9,109.042,825000,412500,True
+Lichtenberg,9,Gudrunstr. 7-20,,Feierhalle,2026-2030,False,310.9,135.895,1400000,700000,True
+Lichtenberg,10,Gudrunstr. 7-20,,Verwaltungsgebäude,2026-2030,False,356.0,57.531,950000,475000,True
+Lichtenberg,72,Gudrunstr. 7-20,,Sozialgebäude,2036-2040,False,341.5,65.305,875000,437500,True
+Lichtenberg,11,Franz-Jacob-Str. 33,Sonnenuhr-Schule (Grundschule),Sporthalle (Geb. B),2026-2030,False,894.9,44.611,1300000,650000,True
+Lichtenberg,12,Franz-Jacob-Str. 33,Sonnenuhr-Schule (Grundschule),Schule (Geb. A),2026-2030,False,2643.1,39.268,1175000,587500,True
+Lichtenberg,13,Römerweg 30-32,17. Schule (Integrierte Sekundarschule),Schule (Geb. B),2026-2030,False,2177.6,748.5,7225000,3612500,True
+Lichtenberg,14,Römerweg 30-32,17. Schule (Integrierte Sekundarschule),Sanitär-/Sozialtrakt (Geb. F),2026-2030,False,188.9,65.899,600000,300000,True
+Lichtenberg,15,Römerweg 30-32,17. Schule (Integrierte Sekundarschule),Schule (Geb. A),2026-2030,True,1474.1,149.807,2000000,1000000,True
+Lichtenberg,94,Römerweg 30-32,17. Schule (Integrierte Sekundarschule),Sporthalle (Geb. D),2036-2040,False,1786.7,67.356,1825000,912500,True
+Lichtenberg,200,Römerweg 30-32,17. Schule (Integrierte Sekundarschule),MUR (Geb. C),2041-2045,False,942.5,21.091,1925000,962500,True
+Lichtenberg,16,Wustrower Str. 28,Schule am Wäldchen (Grundschule),Schule (Geb. A),2026-2030,False,2648.4,30.906,1225000,612500,True
+Lichtenberg,169,Wustrower Str. 28,Schule am Wäldchen (Grundschule),Sporthalle (Geb. B),2041-2045,False,913.2,13.638,550000,275000,True
+Lichtenberg,17,Alt-Friedrichsfelde 66,Adam-Ries-Schule (Grundschule),Sporthalle (Geb. B),2031-2035,False,904.7,39.124,1525000,762500,True
+Lichtenberg,29,Alt-Friedrichsfelde 66,Adam-Ries-Schule (Grundschule),Schule (Geb. A),2031-2035,False,2730.0,377.556,6500000,3250000,True
+Lichtenberg,18,Wustrower Str. 26,Schule am Wäldchen (Grundschule),Sporthalle (Geb. F ),2031-2035,False,910.9,22.724,1325000,662500,True
+Lichtenberg,19,Wustrower Str. 26,Schule am Wäldchen (Grundschule),Schule (Geb. A),2031-2035,False,2642.4,40.158,3125000,1562500,True
+Lichtenberg,158,Wustrower Str. 26,Schule am Wäldchen (Grundschule),MUR (Geb. B),2041-2045,False,861.7,13.897,450000,225000,True
+Lichtenberg,168,Wustrower Str. 26,Schule am Wäldchen (Grundschule),Sporthalle (Geb. D),2041-2045,False,874.8,14.013,550000,275000,True
+Lichtenberg,174,Wustrower Str. 26,Schule am Wäldchen (Grundschule),Sporthalle (Geb. C),2041-2045,False,909.5,22.697,1325000,662500,True
+Lichtenberg,20,Malchower Chaussee 2,Grüner Campus Malchow (Gemeinschaftsschule),Schule (Geb. A),2031-2035,False,1632.5,376.818,4500000,2250000,True
+Lichtenberg,30,Malchower Chaussee 2,Grüner Campus Malchow (Gemeinschaftsschule),Sporthalle (Geb. D),2031-2035,False,352.6,172.988,1700000,850000,True
+Lichtenberg,214,Malchower Chaussee 2,Grüner Campus Malchow (Gemeinschaftsschule),MEB (Geb. B),2041-2045,False,862.9,15.321,1950000,975000,True
+Lichtenberg,217,Malchower Chaussee 2,Grüner Campus Malchow (Gemeinschaftsschule),Sporthalle (Geb. C),2041-2045,False,2024.5,17.541,1675000,837500,True
+Lichtenberg,21,Roedernstr. 69-72,Obersee-Schule (Grundschule),Schule (Geb. A),2031-2035,True,3611.0,267.737,3900000,1950000,True
+Lichtenberg,22,Siegfriedstr. 208,,Schule (Geb. A),2031-2035,False,1698.0,324.849,3475000,1737500,True
+Lichtenberg,23,Baikalstr. 4,,Schule,2031-2035,False,764.7,245.34,1925000,962500,True
+Lichtenberg,24,Wönnichstr. 7,Robinson-Schule (Grundschule),Schule (Geb. A),2031-2035,True,5608.0,292.999,5275000,2637500,True
+Lichtenberg,34,Wönnichstr. 7,Robinson-Schule (Grundschule),Sporthalle (Geb. B),2031-2035,True,428.0,62.246,475000,237500,True
+Lichtenberg,25,Massower Str. 37,Bürgermeister-Ziethen-Schule (Grundschule),Schule (Geb. A),2031-2035,False,2661.8,409.551,7475000,3737500,True
+Lichtenberg,26,Str. 3 Nr. 21,Grundschule am Wartenberger Feld,Schule (Geb. A),2031-2035,False,1344.2,274.65,2500000,1250000,True
+Lichtenberg,36,Str. 3 Nr. 21,Grundschule am Wartenberger Feld,Sporthalle,2031-2035,False,517.3,143.454,875000,437500,True
+Lichtenberg,27,Werneuchener Str. 27,Manfred-von-Ardenne-Gymnasium,Schule (Geb. A),2031-2035,True,5494.3,274.479,3175000,1587500,True
+Lichtenberg,33,Werneuchener Str. 27,Manfred-von-Ardenne-Gymnasium,Sporthalle (Geb. C),2031-2035,False,1152.4,119.946,1725000,862500,True
+Lichtenberg,198,Werneuchener Str. 27,Manfred-von-Ardenne-Gymnasium,MUR (Geb. B),2041-2045,False,943.5,19.716,1675000,837500,True
+Lichtenberg,28,Bernhard-Bästlein-Str. 22,Schule am Roederplatz (Grundschule),Schule (Geb. A),2031-2035,False,2630.5,209.721,7125000,3562500,True
+Lichtenberg,57,Bernhard-Bästlein-Str. 22,Schule am Roederplatz (Grundschule),Sporthalle (Geb. B),2031-2035,False,844.5,20.327,525000,262500,True
+Lichtenberg,206,Bernhard-Bästlein-Str. 22,Schule am Roederplatz (Grundschule),MEB (Geb. C),2041-2045,False,883.0,15.842,1425000,712500,True
+Lichtenberg,31,Massower Str. 39,Bürgermeister-Ziethen-Schule (Grundschule),Schule (Geb. A),2031-2035,False,2635.3,408.344,7475000,3737500,True
+Lichtenberg,63,Massower Str. 39,Bürgermeister-Ziethen-Schule (Grundschule),Sporthalle (Geb. C),2031-2035,False,1341.7,23.495,825000,412500,True
+Lichtenberg,199,Massower Str. 39,Bürgermeister-Ziethen-Schule (Grundschule),MEB (Geb. B),2041-2045,False,882.0,16.76,1425000,712500,True
+Lichtenberg,32,Rüdigerstr. 76,Gerda-Lagerlöf-Grundschule,Schule (Geb. A),2031-2035,False,4485.7,218.126,2675000,1337500,True
+Lichtenberg,213,Rüdigerstr. 76,Gerda-Lagerlöf-Grundschule,MEB (Geb. C),2041-2045,False,883.3,16.028,1425000,712500,True
+Lichtenberg,35,Tasdorfer Str. 45-46,,Sporthalle,2031-2035,False,777.3,160.168,2175000,1087500,True
+Lichtenberg,37,Ehrenfelsstr. 36,Richard-Wagner-Schule (Grundschule),Schule (Geb. A),2031-2035,False,2659.4,99.411,6575000,3287500,True
+Lichtenberg,89,Ehrenfelsstr. 36,Richard-Wagner-Schule (Grundschule),Sporthalle (Geb. B),2036-2040,False,876.1,26.596,950000,475000,True
+Lichtenberg,208,Ehrenfelsstr. 36,Richard-Wagner-Schule (Grundschule),MEB (Geb. C),2041-2045,False,825.7,15.663,1925000,962500,True
+Lichtenberg,38,Malchower Weg 54,Paul-Schmidt-Schule (Integrierte Sekundarschule),Schule (Geb. A),2031-2035,False,798.4,127.123,2725000,1362500,True
+Lichtenberg,92,Malchower Weg 54,Paul-Schmidt-Schule (Integrierte Sekundarschule),MUR (Geb. B),2036-2040,False,1508.0,32.062,1225000,612500,True
+Lichtenberg,96,Malchower Weg 54,Paul-Schmidt-Schule (Integrierte Sekundarschule),MUR (Geb. C),2036-2040,False,634.5,16.689,550000,275000,True
+Lichtenberg,216,Malchower Weg 54,Paul-Schmidt-Schule (Integrierte Sekundarschule),MEB (Geb. F),2041-2045,False,1358.0,20.028,2650000,1325000,True
+Lichtenberg,39,Rathausstr. 8,Schule am Rathaus,Schule (Geb. A),2031-2035,True,4347.3,181.947,2400000,1200000,True
+Lichtenberg,40,Nöldnerstr. 44,Schule an der Victoriastadt (Grundschule),Schule (Geb. B),2031-2035,True,4318.0,287.475,2625000,1312500,True
+Lichtenberg,74,Nöldnerstr. 44,Schule an der Victoriastadt (Grundschule),Sporthalle (Geb. A),2036-2040,True,580.9,79.95,375000,187500,True
+Lichtenberg,204,Nöldnerstr. 44,Schule an der Victoriastadt (Grundschule),MEB (Geb. C),2041-2045,False,1357.6,27.719,2600000,1300000,True
+Lichtenberg,41,Weitlingstr. 11,,Gebäude,2031-2035,False,353.7,111.575,975000,487500,True
+Lichtenberg,43,Paul-Junius-Str. 71,Schlaufuchs-Grundschule,VHS,2031-2035,False,5223.8,308.181,2850000,1425000,True
+Lichtenberg,44,Werneuchener Str. 15,Philipp-Reis-Schule (Integrierte Sekundarschule),Sporthalle (Geb. C),2031-2035,False,1395.7,37.369,850000,425000,True
+Lichtenberg,48,Werneuchener Str. 15,Philipp-Reis-Schule (Integrierte Sekundarschule),Schule (Geb. A),2031-2035,False,2600.0,35.416,1150000,575000,True
+Lichtenberg,45,Zachertstr. 30-50,,Gaststätte,2031-2035,False,415.0,78.015,950000,475000,True
+Lichtenberg,119,Zachertstr. 30-50,,Sportfunktionsgebäude,2036-2040,False,720.1,21.549,850000,425000,True
+Lichtenberg,46,Ahrensfelder Chaussee 41,Barnim-Gymnasium,Sporthalle (Geb. B),2031-2035,False,4383.2,240.685,6100000,3050000,True
+Lichtenberg,56,Ahrensfelder Chaussee 41,Barnim-Gymnasium,Schule (Geb. A),2031-2035,False,5659.1,216.049,7525000,3762500,True
+Lichtenberg,211,Ahrensfelder Chaussee 41,Barnim-Gymnasium,MEB  (Geb. C),2041-2045,False,2598.0,26.007,2225000,1112500,True
+Lichtenberg,47,Türrschmidtstr. 24-25,,Gebäude,2031-2035,False,1438.3,68.49,1425000,712500,True
+Lichtenberg,49,Lisztstr. 6,Karlshorster Schule (Grundschule),Sporthalle (Geb. C),2031-2035,False,594.5,52.7,375000,187500,True
+Lichtenberg,118,Lisztstr. 6,Karlshorster Schule (Grundschule),Schule (Geb. A),2036-2040,False,3669.2,54.23,1650000,825000,True
+Lichtenberg,196,Lisztstr. 6,Karlshorster Schule (Grundschule),MEB (Geb. B),2041-2045,False,1582.4,25.958,2225000,1112500,True
+Lichtenberg,50,Wartiner Str. 23,Feldmark-Schule (Grundschule),Schule (Geb. A),2031-2035,False,5874.6,212.872,7650000,3825000,True
+Lichtenberg,77,Wartiner Str. 23,Feldmark-Schule (Grundschule),Sporthalle (Geb. B),2036-2040,False,2000.6,93.71,2375000,1187500,True
+Lichtenberg,51,Lückstraße 63,Immanuel-Kant-Gymnasium,Schule (Geb. B),2031-2035,False,2442.2,109.609,1325000,662500,True
+Lichtenberg,53,Lückstraße 63,Immanuel-Kant-Gymnasium,Schule (Geb. A),2031-2035,False,4464.8,147.668,2200000,1100000,True
+Lichtenberg,52,Schwarzmeerstr. 57,,Gebäude,2031-2035,False,282.0,34.919,575000,287500,True
+Lichtenberg,54,Gotlindestr. 80,,Ausbildungsgebäude,2031-2035,True,204.4,29.592,500000,250000,True
+Lichtenberg,58,Lincolnstr. 67,Friedrichsfelder Schule (Grundschule),Sporthalle (Geb. B),2031-2035,False,492.4,12.633,300000,150000,True
+Lichtenberg,60,Lincolnstr. 67,Friedrichsfelder Schule (Grundschule),Schule (Geb. A),2031-2035,False,2730.9,36.586,1200000,600000,True
+Lichtenberg,59,Alfred-Jung-Str. 19,Schule am Fennpfuhl,Sporthalle (Geb. B),2031-2035,False,843.5,17.786,525000,262500,True
+Lichtenberg,62,Alfred-Jung-Str. 19,Schule am Fennpfuhl,Schule (Geb. A),2031-2035,False,2620.2,32.568,1150000,575000,True
+Lichtenberg,61,Atzpodienstr. 19,Schule auf dem lichten Berg (Grundschule),Schule (Geb. A),2031-2035,False,2693.1,35.887,1175000,587500,True
+Lichtenberg,93,Atzpodienstr. 19,Schule auf dem lichten Berg (Grundschule),Sporthalle (Geb. B),2036-2040,False,2028.8,67.661,2075000,1037500,True
+Lichtenberg,188,Atzpodienstr. 19,Schule auf dem lichten Berg (Grundschule),MEB (Geb. D),2041-2045,False,1356.6,56.689,3775000,2875000,True
+Lichtenberg,64,Doberaner Str. 53,,Sporthalle (Geb. F),2031-2035,False,968.1,15.769,600000,300000,True
+Lichtenberg,69,Doberaner Str. 53,,Schule (Geb. C),2031-2035,False,2643.8,38.936,4175000,2087500,True
+Lichtenberg,65,Am Breiten Luch 5,Martin-Niemöller-Grundschule,Sporthalle (Geb. B),2031-2035,False,1404.6,26.856,1187500,912500,True
+Lichtenberg,67,Am Breiten Luch 5,Martin-Niemöller-Grundschule,Schule (Geb. A),2031-2035,False,2653.4,36.707,3125000,1562500,True
+Lichtenberg,66,Barther Str. 27,Schule im Ostseekarree (Grundschule),Sporthalle (Geb. B),2031-2035,False,891.9,10.855,512500,275000,True
+Lichtenberg,70,Barther Str. 27,Schule im Ostseekarree (Grundschule),Schule (Geb. A),2031-2035,False,2652.9,34.409,3125000,1562500,True
+Lichtenberg,210,Barther Str. 27,Schule im Ostseekarree (Grundschule),MEB (Geb. C),2041-2045,False,863.1,15.714,1425000,712500,True
+Lichtenberg,68,Doberaner Str. 58,,Schule (Geb. A),2031-2035,False,2659.4,39.043,4175000,2087500,True
+Lichtenberg,201,Doberaner Str. 58,,MEB (Geb. G),2041-2045,False,2598.1,35.587,3400000,1700000,True
+Lichtenberg,71,Degner Str. 40,,JFE,2036-2040,False,517.9,67.162,650000,325000,True
+Lichtenberg,73,Paul-Junius-Str. 15,Carl-von-Linné-Schule,Schule (Geb. A),2036-2040,False,11831.1,247.472,5025000,2512500,True
+Lichtenberg,141,Paul-Junius-Str. 15,Carl-von-Linné-Schule,MUR (Geb. B),2036-2040,False,1379.4,18.314,500000,250000,True
+Lichtenberg,75,Allee der Kosmonauten 22,Kosmos-Schule (Integrierte Sekundarschule),Schule (Geb. A),2036-2040,False,25126.6,501.911,21725000,10862500,True
+Lichtenberg,76,Degnerstr. 71-77,Schule Am Faulen See (Grundschule),Schule (Geb. A),2036-2040,False,2575.4,98.185,5825000,2912500,True
+Lichtenberg,81,Degnerstr. 71-77,Schule Am Faulen See (Grundschule),Sporthalle (Geb. B),2036-2040,False,872.1,37.897,950000,475000,True
+Lichtenberg,78,Fischerstr. 15,,Sportfunktionsgebäude,2036-2040,False,731.3,23.042,1025000,512500,True
+Lichtenberg,79,Erieseering 4-6,,JFE,2036-2040,False,1531.5,116.609,3075000,1537500,True
+Lichtenberg,80,Römerweg 120,Lew-Tolstoi-Schule (Grundschule),Schule (Geb. B),2036-2040,False,2741.0,73.617,2850000,1425000,True
+Lichtenberg,87,Römerweg 120,Lew-Tolstoi-Schule (Grundschule),Anbau (Geb. A),2036-2040,False,1738.0,52.25,3625000,1812500,True
+Lichtenberg,88,Römerweg 120,Lew-Tolstoi-Schule (Grundschule),Sporthalle (Geb. C),2036-2040,False,484.5,23.99,525000,262500,True
+Lichtenberg,215,Römerweg 120,Lew-Tolstoi-Schule (Grundschule),Sporthalle (Geb. D),2041-2045,False,1457.5,26.86,2450000,1225000,True
+Lichtenberg,82,Rudolf-Seiffert-Str. 37,,Sporthalle,2036-2040,False,894.7,56.005,1550000,775000,True
+Lichtenberg,83,Schleizer Str. 67,39. Schule (Grundschule),Sporthalle (Geb. B),2036-2040,False,2132.1,84.428,2425000,1212500,True
+Lichtenberg,109,Schleizer Str. 67,39. Schule (Grundschule),Schule (Geb. A),2036-2040,False,5213.0,94.802,4300000,2150000,True
+Lichtenberg,84,Blockdammweg 60,Seepark-Grundschule,Sporthalle,2036-2040,False,2184.0,82.321,2450000,1225000,True
+Lichtenberg,113,Blockdammweg 60,Seepark-Grundschule,Schule,2036-2040,False,5296.3,93.501,4325000,2162500,True
+Lichtenberg,85,Schulze-Boysen-Str. 40,,Gebäude,2036-2040,False,353.1,26.734,825000,412500,True
+Lichtenberg,86,Egon-Erwin-Kisch-Str. 32,,Gebäude,2036-2040,False,816.5,58.93,1825000,912500,True
+Lichtenberg,90,Otto-Marquardt-Str. 12-14,,Schule (Geb. A),2036-2040,False,6379.9,127.704,5500000,2750000,True
+Lichtenberg,203,Otto-Marquardt-Str. 12-14,,MEB (Geb. C),2041-2045,False,1346.1,27.633,2600000,1300000,True
+Lichtenberg,91,Oberseestr. 98,,Bürogebäude,2036-2040,False,1490.9,32.79,1125000,562500,True
+Lichtenberg,95,Malchower Weg 66,Paul-Schmidt-Schule (Integrierte Sekundarschule),Schule (JVS),2036-2040,False,292.5,19.099,375000,187500,True
+Lichtenberg,97,Neustrelitzer Str. 63,,Vereinshaus,2036-2040,False,353.6,34.702,800000,400000,True
+Lichtenberg,98,Scheffelstr. 21,,Sportfunktionsgebäude,2036-2040,False,568.1,10.222,425000,212500,True
+Lichtenberg,100,Edgarstr. 2,,Sporthalle,2036-2040,False,900.0,42.315,1575000,787500,True
+Lichtenberg,101,Liebenwalder Str. 22,,Sporthalle (Geb. C),2036-2040,False,1390.4,53.989,2025000,1012500,True
+Lichtenberg,126,Liebenwalder Str. 22,,Schule (Geb. A),2036-2040,False,2671.0,40.42,1175000,587500,True
+Lichtenberg,197,Liebenwalder Str. 22,,MEB (Geb. B),2041-2045,False,1582.0,25.902,2225000,1112500,True
+Lichtenberg,102,Prendener Str. 29,Matibi-Schule (Grundschule),Sporthalle (Geb. B),2036-2040,False,3656.9,77.43,1625000,812500,True
+Lichtenberg,130,Prendener Str. 29,Matibi-Schule (Grundschule),Schule (Geb. A),2036-2040,False,7313.4,84.683,3450000,1725000,True
+Lichtenberg,150,Prendener Str. 29,Matibi-Schule (Grundschule),Sportfunktionsgebäude (Geb. C),2041-2045,False,644.1,6.509,225000,112500,True
+Lichtenberg,103,Liebenwalder Str. 20,Brodowin-Schule (Grundschule),Sporthalle (Geb. A),2036-2040,False,1922.4,52.817,1700000,850000,True
+Lichtenberg,104,Alfred-Kowalke-Str. 24,,Bürogebäude,2036-2040,False,4629.3,102.037,5550000,2775000,True
+Lichtenberg,106,Harnackstr. 25,07. Schule (Grundschule),Sporthalle (Geb. C),2036-2040,False,1377.8,33.78,850000,425000,True
+Lichtenberg,153,Harnackstr. 25,07. Schule (Grundschule),Schule (Geb. B),2041-2045,False,2608.8,31.366,1150000,575000,True
+Lichtenberg,107,Dolgenseestr. 60,Schmetterlings-Grundschule,Sporthalle (Geb. D),2036-2040,False,1438.4,36.009,900000,450000,True
+Lichtenberg,134,Dolgenseestr. 60,Schmetterlings-Grundschule,Schule (Geb. B),2036-2040,False,2708.1,34.842,1200000,600000,True
+Lichtenberg,135,Dolgenseestr. 60,Schmetterlings-Grundschule,Schule (Geb. A),2036-2040,False,2719.9,34.367,1200000,600000,True
+Lichtenberg,212,Dolgenseestr. 60,Schmetterlings-Grundschule,MEB (Geb. C),2041-2045,False,1645.6,15.475,1300000,650000,True
+Lichtenberg,108,Ribnitzer Str. 1b,,Soziokulturelles Zentrum,2036-2040,False,1689.4,51.206,900000,450000,True
+Lichtenberg,110,Fennpfuhlweg 53,,Sportfunktionsgebäude,2036-2040,False,740.5,11.491,950000,475000,True
+Lichtenberg,111,Ruschestr. 90,,Sportfunktionsgebäude,2036-2040,False,516.4,10.151,1075000,537500,True
+Lichtenberg,112,Goeckestr. 35,,MZG (Geb. D),2036-2040,False,592.2,25.645,500000,250000,True
+Lichtenberg,114,Hauffstr. 13-20,,Sportfunktionsgebäude,2036-2040,False,468.3,5.72,325000,162500,True
+Lichtenberg,115,Bornitzstr. 83,,Sportfunktionsgebäude,2036-2040,False,493.7,7.606,800000,400000,True
+Lichtenberg,116,Siegfriedstr. 71,,Sportfunktionsgebäude,2036-2040,False,1030.7,10.248,675000,337500,True
+Lichtenberg,117,Grevesmühlener Str. 43,,JFE,2036-2040,False,364.9,12.291,125000,62500,True
+Lichtenberg,120,Sandinostr. 10 (Landsberger Allee),Schule am Wilhelmsberg (Grundschule),MUR (Geb. D),2036-2040,False,944.8,29.232,975000,487500,True
+Lichtenberg,147,Sandinostr. 10 (Landsberger Allee),Schule am Wilhelmsberg (Grundschule),Schule (Geb. A),2041-2045,False,2683.6,43.195,1925000,962500,True
+Lichtenberg,121,Bernhard-Bästlein-Str. 56,Hans-Rosenthal-Grundschule,Sporthalle (Geb. B),2036-2040,False,1344.6,30.921,850000,425000,True
+Lichtenberg,128,Bernhard-Bästlein-Str. 56,Hans-Rosenthal-Grundschule,Schule (Geb. A),2036-2040,False,2684.4,39.828,1175000,587500,True
+Lichtenberg,122,Franz-Mett-Str. 18,,Sporthalle,2036-2040,False,1311.2,30.093,850000,425000,True
+Lichtenberg,123,Seehausenerstr. 5,,Sporthalle,2036-2040,False,1287.9,24.277,475000,237500,True
+Lichtenberg,124,Franz-Jacob-Str. 8,Johann-ttfried-Herder-Gymnasium,Sporthalle (Geb. C),2036-2040,False,1331.6,28.825,825000,412500,True
+Lichtenberg,152,Franz-Jacob-Str. 8,Johann-ttfried-Herder-Gymnasium,Schule (Geb. A),2041-2045,False,2484.0,30.34,1100000,550000,True
+Lichtenberg,154,Franz-Jacob-Str. 8,Johann-ttfried-Herder-Gymnasium,Schule (Geb. B),2041-2045,False,2495.1,30.393,1125000,562500,True
+Lichtenberg,125,Sewanstr. 184,Bernhard-Grzimek-Schule (Grundschule),Sporthalle (Geb. B),2036-2040,False,875.6,21.796,550000,275000,True
+Lichtenberg,132,Sewanstr. 184,Bernhard-Grzimek-Schule (Grundschule),Schule (Geb. A),2036-2040,False,2643.1,35.597,1175000,587500,True
+Lichtenberg,191,Sewanstr. 184,Bernhard-Grzimek-Schule (Grundschule),HOMEB (Geb. C),2041-2045,False,1628.4,14.956,1025000,512500,True
+Lichtenberg,127,Josef-Orlopp-Str. 20,Schule im Gutspark (Grundschule),Schule (Geb. A),2036-2040,False,2616.0,39.577,1150000,575000,True
+Lichtenberg,136,Josef-Orlopp-Str. 20,Schule im Gutspark (Grundschule),Sporthalle (Geb. B),2036-2040,False,900.3,28.824,1325000,662500,True
+Lichtenberg,129,Paul-Junius-Str. 69,Schlaufuchs-Grundschule,Sporthalle (Geb. B),2036-2040,False,896.6,19.946,550000,275000,True
+Lichtenberg,159,Paul-Junius-Str. 69,Schlaufuchs-Grundschule,Schule (Geb. A),2041-2045,False,2718.3,31.844,1200000,600000,True
+Lichtenberg,131,Werneuchener Str. 14,Philipp-Reis-Schule (Integrierte Sekundarschule),Schule (Geb. B),2036-2040,False,2535.0,34.511,1125000,562500,True
+Lichtenberg,133,Prendener Str. 15,Matibi-Schule (Grundschule),Schule (Geb. A),2036-2040,False,3843.8,50.127,1700000,850000,True
+Lichtenberg,137,Dolgenseestr. 60 A,Schmetterlings-Grundschule,JFE,2036-2040,False,661.2,23.494,700000,350000,True
+Lichtenberg,138,Ribnitzer Str. 1,,Sporthalle,2036-2040,False,902.0,17.32,550000,275000,True
+Lichtenberg,139,"Wartenberger Str. 123, Am Breiten Luch 21",,Sportfunktionsgebäude,2036-2040,False,398.8,4.899,150000,75000,True
+Lichtenberg,140,Klützer Str. 36,,Sporthalle,2036-2040,False,778.4,11.183,275000,137500,True
+Lichtenberg,142,Am Breiten Luch 17/19,Martin-Niemöller-Grundschule,Sporthalle (Geb. B),2036-2040,False,911.1,20.125,1137500,712500,True
+Lichtenberg,144,Am Breiten Luch 17/19,Martin-Niemöller-Grundschule,Schule (Geb. A),2036-2040,False,2657.8,38.354,4437500,1562500,True
+Lichtenberg,178,Am Breiten Luch 17/19,Martin-Niemöller-Grundschule,MZG (Geb. C),2041-2045,False,563.9,9.251,512500,237500,True
+Lichtenberg,143,Doberaner Str. 55,,Sporthalle (Geb. D),2036-2040,False,1368.4,15.334,1300000,425000,True
+Lichtenberg,145,Doberaner Str. 55,,Schule (Geb. B),2036-2040,False,2732.5,41.427,4200000,2100000,True
+Lichtenberg,146,Sandinostr. 8,Schule am Wilhelmsberg (Grundschule),Schule (Geb. A),2041-2045,False,2700.8,45.104,2025000,1012500,True
+Lichtenberg,207,Sandinostr. 8,Schule am Wilhelmsberg (Grundschule),MEB (Geb. C),2041-2045,False,1677.0,25.211,2275000,1137500,True
+Lichtenberg,148,Sewanstr. 41,Grundschule am Tränkegraben,Sporthalle (Geb. B),2041-2045,False,1456.8,18.603,525000,262500,True
+Lichtenberg,181,Sewanstr. 41,Grundschule am Tränkegraben,Schule (Geb. A),2041-2045,False,3409.7,30.029,2112500,875000,True
+Lichtenberg,149,Dolgenseestr. 42,,Sportfunktionsgebäude,2041-2045,False,351.7,3.724,125000,62500,True
+Lichtenberg,156,Dolgenseestr. 42,,Sporthalle (Geb. A),2041-2045,False,843.6,15.353,550000,275000,True
+Lichtenberg,151,Konrad-Wolf-Str. 11,Orankesee Schule (Grundschule),Sporthalle (Geb. B),2041-2045,False,1456.6,17.339,525000,262500,True
+Lichtenberg,183,Konrad-Wolf-Str. 11,Orankesee Schule (Grundschule),Schule (Geb. A),2041-2045,False,3464.6,29.797,1762500,887500,True
+Lichtenberg,155,Storkower Str. 209 A,May-Ayim-Schule (Integrierte Sekundarschule),Sportfunktionsgebäude,2041-2045,False,345.9,4.242,125000,62500,True
+Lichtenberg,157,Harnackstr. 17,07. Schule (Grundschule),Schule (Geb. A),2041-2045,False,2655.2,31.206,1175000,587500,True
+Lichtenberg,160,Gensinger Str. 56,,Sporthalle (Geb. A ),2041-2045,False,859.2,14.868,525000,262500,True
+Lichtenberg,161,Leuenberger Str. 5,,Sporthalle,2041-2045,False,908.3,15.489,550000,275000,True
+Lichtenberg,162,Große-Leege-Str. 103,,Bürogebäude,2041-2045,False,8805.5,68.155,3525000,1762500,True
+Lichtenberg,177,Große-Leege-Str. 103,,MZG,2041-2045,False,3052.1,48.913,2675000,2400000,True
+Lichtenberg,164,Erich-Kurz-Str. 6-10,Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule),Schule mit integrierter Sporthalle (Geb. A),2041-2045,False,7113.1,134.549,10775000,5387500,True
+Lichtenberg,202,Erich-Kurz-Str. 6-10,Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule),MEB (Geb. C),2041-2045,False,883.0,16.166,1425000,712500,True
+Lichtenberg,165,Rüdickenstr. 24,,MUR (Geb. A),2041-2045,False,943.9,13.254,500000,250000,True
+Lichtenberg,173,Rüdickenstr. 24,,Sporthalle (Geb. B),2041-2045,False,899.4,12.821,550000,275000,True
+Lichtenberg,166,Storkower Str. 209B,May-Ayim-Schule (Integrierte Sekundarschule),Sporthalle (Geb. A),2041-2045,False,1338.6,12.703,475000,237500,True
+Lichtenberg,170,Storkower Str. 209B,May-Ayim-Schule (Integrierte Sekundarschule),Schule (Geb. B),2041-2045,False,6043.4,51.338,2675000,1337500,True
+Lichtenberg,167,Anton-Saefkow-Platz 5,,Sporthalle,2041-2045,False,2180.4,26.847,1125000,562500,True
+Lichtenberg,171,Wartiner Str. 6,Phönix-Grundschule  ,Sporthalle (Geb. B),2041-2045,False,856.8,13.195,550000,275000,True
+Lichtenberg,180,Wartiner Str. 6,Phönix-Grundschule  ,Schule (Geb. A),2041-2045,False,2845.1,24.171,1375000,662500,True
+Lichtenberg,172,Neustrelitzer Str. 61,,Sportfunktionsgebäude,2041-2045,False,344.2,2.967,125000,62500,True
+Lichtenberg,176,Hagenstr. 26,,Sporthalle (Geb. D),2041-2045,False,899.9,11.349,2675000,275000,True
+Lichtenberg,179,Am Tierpark 19,,Sporthalle (Geb. A),2041-2045,False,908.7,10.483,937500,275000,True
+Lichtenberg,182,Egon-Erwin-Kisch-Str. 106,,Bürogebäude,2041-2045,False,1763.0,33.152,2125000,1237500,True
+Lichtenberg,184,Zu den Krugwiesen 10,,Gebäude,2041-2045,False,1688.5,24.724,1775000,875000,True
+Lichtenberg,185,Klützer Str. 42,,Sporthalle,2041-2045,False,696.2,23.989,1837500,900000,True
+Lichtenberg,186,Wartiner Str. 1-3,Elsa-Neumann-Schule (Integrierte Sekundarschule),Sporthalle (Geb. B),2041-2045,False,1584.7,28.885,1012500,937500,True
+Lichtenberg,193,Wartiner Str. 1-3,Elsa-Neumann-Schule (Integrierte Sekundarschule),Schule (Geb. A),2041-2045,False,7301.5,68.095,6600000,3300000,True
+Lichtenberg,187,Coppistr. 8,,Sportfunktionsgebäude,2041-2045,False,407.7,2.455,1637500,75000,True
+Lichtenberg,189,Welsestr. 50,,Sporthalle,2041-2045,False,1404.3,24.192,1337500,900000,True
+Lichtenberg,190,Paul-Junius-Str. 73,Schlaufuchs-Grundschule,Gebäude,2041-2045,False,351.5,10.129,2400000,437500,True
+Lichtenberg,192,Paul-Junius-Str. 73,Schlaufuchs-Grundschule,Gebäude,2041-2045,False,351.2,9.956,875000,437500,True
+Lichtenberg,194,Wartiner Str. 47-49,,Schule (Geb. A),2041-2045,False,1736.4,40.372,3700000,1850000,True
+Lichtenberg,195,Herzbergstr. 79,Schule am grünen Grund,Schule (Geb. A),2041-2045,False,1087.8,27.991,1050000,525000,True
+Lichtenberg,205,Wustrower Str. 22-24,Randow-Schule (Grundschule),MEB (Geb. G),2041-2045,False,1644.7,26.104,2250000,1125000,True
+Lichtenberg,209,Hohenschönhauser Str. 76,,Sportfunktionsgebäude,2041-2045,False,393.3,5.242,275000,137500,True
+Tempelhof-Schöneberg,1,Lichtenrader Damm 224-230,Georg-Büchner-Schule,"Schulgebäude mit Sporthalle, Hausmeister",2021-2025,False,5999.0,1302.0,11320000,3900000,True
+Tempelhof-Schöneberg,2,Kolonnenstr. 21,Robert-Blum-Schule,Schulgebäude und Sporthalle,2021-2025,True,10163.0,1244.0,7540000,3010000,True
+Tempelhof-Schöneberg,3,Feurigstr. 57,Teltow-Schule,Sporthalle,2021-2025,False,856.0,289.0,1480000,460000,True
+Tempelhof-Schöneberg,11,Feurigstr. 57,Teltow-Schule,Schulgebäude,2021-2025,True,4534.0,388.0,2760000,1440000,True
+Tempelhof-Schöneberg,14,Feurigstr. 57,Teltow-Schule,Beratungsstelle LSA/ Musik/Vorklassen..,2021-2025,True,2020.0,164.0,2760000,650000,True
+Tempelhof-Schöneberg,4,Illstr. 4-6,Fläming-Schule,Schulgebäude,2021-2025,False,4815.0,699.0,6250000,2650000,True
+Tempelhof-Schöneberg,13,Illstr. 4-6,Fläming-Schule,Sporthalle,2021-2025,False,1249.0,232.0,1070000,1070000,False
+Tempelhof-Schöneberg,5,Mettestr. 8,Sternberg - Grundschule / Rückert-Schule,Schulgebäude,2021-2025,False,1394.0,258.0,2350000,820000,True
+Tempelhof-Schöneberg,6,Mettestr. 8,Sternberg - Grundschule / Rückert-Schule,Schulgebäude,2021-2025,False,12513.0,597.0,17650000,2610000,True
+Tempelhof-Schöneberg,7,Germaniastr. 4-6,Luise-Henriette-Schule,Schulgebäude,2021-2025,True,6729.0,534.0,10760000,2030000,True
+Tempelhof-Schöneberg,78,Germaniastr. 4-6,Luise-Henriette-Schule,Doppelsporthalle,2031-2035,False,1155.0,315.0,2610000,690000,True
+Tempelhof-Schöneberg,186,Germaniastr. 4-6,Luise-Henriette-Schule,Pavillon-1,2041-2045,False,366.0,75.0,400000,340000,True
+Tempelhof-Schöneberg,187,Germaniastr. 4-6,Luise-Henriette-Schule,Pavillon-2,2041-2045,False,364.0,74.0,400000,340000,True
+Tempelhof-Schöneberg,8,Alt-Marienfelde 52,Solling-Schule,Schulgebäude,2021-2025,False,5501.0,573.0,10390000,2990000,True
+Tempelhof-Schöneberg,15,Alt-Marienfelde 52,Solling-Schule,Sporthalle,2021-2025,False,946.0,139.0,1260000,780000,True
+Tempelhof-Schöneberg,9,Belziger Str. 43-51,Gustav-Langenscheidt-Schule,Sporthalle,2021-2025,True,696.0,137.0,1800000,430000,True
+Tempelhof-Schöneberg,10,Belziger Str. 43-51,Gustav-Langenscheidt-Schule,Schulgebäude,2021-2025,True,5478.0,455.0,10060000,2270000,True
+Tempelhof-Schöneberg,12,Kaiserin-Augusta-Str. 19-20,Askanische Schule,Schulgebäude,2021-2025,True,7920.0,462.0,2330000,1950000,True
+Tempelhof-Schöneberg,17,Kaiserin-Augusta-Str. 19-20,Askanische Schule,Mobile Klassen,2021-2025,False,356.0,11.0,10090000,40000,True
+Tempelhof-Schöneberg,16,Felixstr. 26,Paul-Simmel-Schule,Schulgebäude,2021-2025,False,3693.0,330.0,5450000,2200000,True
+Tempelhof-Schöneberg,19,Felixstr. 26,Paul-Simmel-Schule,Mobile Klassen,2021-2025,False,612.0,55.0,1040000,420000,True
+Tempelhof-Schöneberg,185,Felixstr. 26,Paul-Simmel-Schule,Sporthalle mit Hausmeisterwohnung,2041-2045,False,1428.0,41.0,160000,160000,False
+Tempelhof-Schöneberg,18,Pallasstr. 15-17,Spreewald-Schule,Sporthalle,2021-2025,False,5449.0,43.0,2850000,620000,True
+Tempelhof-Schöneberg,76,Pallasstr. 15-17,Spreewald-Schule,Schulgebäude,2031-2035,True,4572.0,614.0,3090000,1970000,True
+Tempelhof-Schöneberg,20,Martin-Luther-Str. 77,Betreuungseinrichtung Weiße Rose / Thomas-Dehler-Bibliothek,Betreuungseinrichtungen,2026-2030,False,1062.0,539.0,920000,920000,False
+Tempelhof-Schöneberg,99,Martin-Luther-Str. 77,Betreuungseinrichtung Weiße Rose / Thomas-Dehler-Bibliothek,Bibliothek,2031-2035,False,327.0,107.0,260000,260000,False
+Tempelhof-Schöneberg,21,Konradinstr. 15-17,Paul-Klee-Schule,Schulgebäude,2021-2025,False,6095.0,693.0,3020000,2010000,True
+Tempelhof-Schöneberg,30,Konradinstr. 15-17,Paul-Klee-Schule,Sporthalle,2026-2030,False,1118.0,289.0,5300000,670000,True
+Tempelhof-Schöneberg,22,Ringstr. 106,Johanna-Eck-Schule,"Sporthalle, Aula, Hausmeister",2021-2025,False,6816.0,874.0,11560000,2580000,True
+Tempelhof-Schöneberg,177,Ringstr. 106,Johanna-Eck-Schule,Sporthalle,2041-2045,False,957.0,70.0,1830000,800000,True
+Tempelhof-Schöneberg,23,Wolfsburger Weg 13-19,Schätzelberg-Schule,Schulgebäude,2021-2025,False,1886.0,471.0,3900000,1510000,True
+Tempelhof-Schöneberg,97,Wolfsburger Weg 13-19,Schätzelberg-Schule,Sporthalle,2031-2035,False,774.0,210.0,1040000,500000,True
+Tempelhof-Schöneberg,124,Wolfsburger Weg 13-19,Schätzelberg-Schule,Schulkindergarten,2036-2040,False,623.0,68.0,260000,200000,True
+Tempelhof-Schöneberg,24,Tempelhofer Damm 165,Rathaus Tempelhof,Rathaus Tempelhof - Altbau,2021-2025,False,14065.0,1252.0,4060000,4060000,False
+Tempelhof-Schöneberg,46,Tempelhofer Damm 165,Rathaus Tempelhof,Rathaus Tempelhof - Neubau,2026-2030,False,2257.0,210.0,1050000,1050000,False
+Tempelhof-Schöneberg,25,Grimmstr. 9-11,Theodor-Haubach-Schule,Mehrzweckräume und Verwaltung,2021-2025,False,2709.0,446.0,3570000,1250000,True
+Tempelhof-Schöneberg,29,Grimmstr. 9-11,Theodor-Haubach-Schule,Sporthalle,2026-2030,False,741.0,227.0,1400000,510000,True
+Tempelhof-Schöneberg,32,Grimmstr. 9-11,Theodor-Haubach-Schule,Mobile Klassen,2026-2030,False,324.0,197.0,530000,530000,False
+Tempelhof-Schöneberg,39,Grimmstr. 9-11,Theodor-Haubach-Schule,Klassentrakt-3,2026-2030,False,643.0,126.0,1470000,410000,True
+Tempelhof-Schöneberg,40,Grimmstr. 9-11,Theodor-Haubach-Schule,Klassentrakt-1,2026-2030,False,646.0,126.0,1470000,410000,True
+Tempelhof-Schöneberg,41,Grimmstr. 9-11,Theodor-Haubach-Schule,Klassentrakt-2,2026-2030,False,591.0,116.0,1390000,380000,True
+Tempelhof-Schöneberg,26,Strelitzstr. 15-17,Sozialamt,Dienstgebäude,2021-2025,False,3856.0,510.0,1370000,1370000,False
+Tempelhof-Schöneberg,27,Niedstr. 1-2,Rathaus-Friedenau,Rathaus-Friedenau,2021-2025,True,11899.0,1012.0,2780000,2780000,False
+Tempelhof-Schöneberg,28,Alt-Tempelhof 53-57,Schule Am Berlinickeplatz,Schulgebäude,2021-2025,True,4070.0,520.0,6810000,1240000,True
+Tempelhof-Schöneberg,85,Alt-Tempelhof 53-57,Schule Am Berlinickeplatz,Doppelsporthalle,2031-2035,False,1182.0,269.0,2560000,700000,True
+Tempelhof-Schöneberg,145,Alt-Tempelhof 53-57,Schule Am Berlinickeplatz,Mobile Klassen,2036-2040,False,325.0,66.0,700000,320000,True
+Tempelhof-Schöneberg,31,Grazer Platz 1-3,Friedenauer Gemeinschaftsschule,Schulgebäude,2026-2030,True,4081.0,496.0,6020000,1340000,True
+Tempelhof-Schöneberg,77,Grazer Platz 1-3,Friedenauer Gemeinschaftsschule,Sporthalle,2031-2035,False,1630.0,327.0,2770000,820000,True
+Tempelhof-Schöneberg,176,Grazer Platz 1-3,Friedenauer Gemeinschaftsschule,Mobile Klassen,2041-2045,False,331.0,28.0,740000,370000,True
+Tempelhof-Schöneberg,33,Nahariyastr. 13,Nahariya-Schule,Schulgebäude,2026-2030,False,3168.0,598.0,3270000,2610000,True
+Tempelhof-Schöneberg,49,Nahariyastr. 13,Nahariya-Schule,Mobile Klassen Altbau,2026-2030,False,658.0,74.0,1170000,560000,True
+Tempelhof-Schöneberg,149,Nahariyastr. 13,Nahariya-Schule,Sporthalle,2041-2045,False,1808.0,219.0,2350000,1230000,True
+Tempelhof-Schöneberg,175,Nahariyastr. 13,Nahariya-Schule,Mobile Klassen Neubau,2041-2045,False,657.0,47.0,890000,450000,True
+Tempelhof-Schöneberg,34,Rathausstr. 27,Gesundheitsamt,Gesundheitsamt,2026-2030,False,5663.0,538.0,2210000,2210000,False
+Tempelhof-Schöneberg,35,Nürnberger Str. 63,VHS-Kolleg,Volkshochschule Kolleg,2026-2030,True,3983.0,517.0,1160000,1160000,False
+Tempelhof-Schöneberg,36,Rackebüller Weg 70,Bruno-H-Bürgel-Schule,Schulgebäude,2026-2030,False,2714.0,499.0,3750000,2210000,True
+Tempelhof-Schöneberg,141,Rackebüller Weg 70,Bruno-H-Bürgel-Schule,Mobile Klassen -  Haus-3,2036-2040,False,416.0,78.0,1000000,350000,True
+Tempelhof-Schöneberg,173,Rackebüller Weg 70,Bruno-H-Bürgel-Schule,Sporthalle,2041-2045,False,1095.0,63.0,1110000,520000,True
+Tempelhof-Schöneberg,178,Rackebüller Weg 70,Bruno-H-Bürgel-Schule,Neubau-Haus-2,2041-2045,False,1500.0,61.0,600000,570000,True
+Tempelhof-Schöneberg,37,Otzenstr. 16-17,Friedenauer Gemeinschaftsschule,Sporthalle,2026-2030,False,821.0,133.0,940000,250000,True
+Tempelhof-Schöneberg,72,Otzenstr. 16-17,Friedenauer Gemeinschaftsschule,Schulgebäude,2031-2035,False,3829.0,643.0,7760000,1940000,True
+Tempelhof-Schöneberg,38,Prühßstr. 91,Sportplatz Volkspark,Sportplatz,2026-2030,False,3083.0,280.0,1250000,1250000,False
+Tempelhof-Schöneberg,42,Rheingaustr. 7,Stechlinsee-Schule,Doppelsporthalle,2026-2030,True,1227.0,130.0,1460000,290000,True
+Tempelhof-Schöneberg,139,Rheingaustr. 7,Stechlinsee-Schule,Schulgebäude,2036-2040,True,4317.0,229.0,2380000,1240000,True
+Tempelhof-Schöneberg,43,Kaiserstr. 17-21,Eckener-Schule,Schulgebäude,2026-2030,True,5925.0,431.0,9200000,1790000,True
+Tempelhof-Schöneberg,153,Kaiserstr. 17-21,Eckener-Schule,Sporthalle,2041-2045,False,866.0,128.0,1590000,720000,True
+Tempelhof-Schöneberg,44,Offenbacher Str. 5a,Ruppin-Schule,Schulgebäude,2026-2030,True,3758.0,307.0,4630000,1180000,True
+Tempelhof-Schöneberg,133,Offenbacher Str. 5a,Ruppin-Schule,Schulgebäude,2036-2040,True,4680.0,310.0,5040000,1180000,True
+Tempelhof-Schöneberg,45,Schwalbacherstr. 3-4,Rheingau-Schule,Schulgebäude mit Sporthalle,2026-2030,True,8750.0,370.0,6340000,2130000,True
+Tempelhof-Schöneberg,115,Schwalbacherstr. 3-4,Rheingau-Schule,Doppelsporthalle,2036-2040,False,983.0,169.0,2610000,710000,True
+Tempelhof-Schöneberg,47,Stierstr. 20a,Seniorenfreizeitstätte Stierstraße,Seniorenfreizeitstätte,2026-2030,False,782.0,103.0,420000,420000,False
+Tempelhof-Schöneberg,48,Wiesbadener Str. 20,Schule im Taunusviertel,Pavillon,2026-2030,False,275.0,14.0,120000,70000,True
+Tempelhof-Schöneberg,156,Wiesbadener Str. 20,Schule im Taunusviertel,Sporthalle,2041-2045,False,1705.0,34.0,530000,230000,True
+Tempelhof-Schöneberg,168,Wiesbadener Str. 20,Schule im Taunusviertel,Schulgebäude,2041-2045,False,2993.0,49.0,910000,380000,True
+Tempelhof-Schöneberg,50,Sponholzstr. 16,Kita Friedenauer Strolche,Kita groß + Garagen,2026-2030,False,2934.0,167.0,1530000,1530000,False
+Tempelhof-Schöneberg,51,Pallasstr. 34,Sophie-Scholl-Schule,Sporthalle,2026-2030,False,2893.0,139.0,5340000,1250000,True
+Tempelhof-Schöneberg,52,Steinmetzstr. 46-50,Neumark-Schule,Mobile Klassen,2026-2030,False,685.0,50.0,1070000,440000,True
+Tempelhof-Schöneberg,83,Steinmetzstr. 46-50,Neumark-Schule,Schulgebäude,2031-2035,True,3986.0,514.0,4230000,1180000,True
+Tempelhof-Schöneberg,86,Steinmetzstr. 46-50,Neumark-Schule,Sporthalle,2031-2035,False,1141.0,289.0,1780000,720000,True
+Tempelhof-Schöneberg,53,Sachsendamm 12,Sporthalle Schöneberg,Sporthalle,2026-2030,False,3131.0,718.0,1200000,1200000,False
+Tempelhof-Schöneberg,54,Halker Zeile 137-149,Annedore-Leber-Schule,Schulgebäude,2026-2030,False,3620.0,889.0,4130000,2310000,True
+Tempelhof-Schöneberg,79,Halker Zeile 137-149,Annedore-Leber-Schule,Sporthalle,2031-2035,False,718.0,268.0,1050000,570000,True
+Tempelhof-Schöneberg,100,Halker Zeile 137-149,Annedore-Leber-Schule,"MZ-Räume, HM-Wohnung",2036-2040,False,249.0,86.0,560000,200000,True
+Tempelhof-Schöneberg,116,Halker Zeile 137-149,Annedore-Leber-Schule,Neubau,2036-2040,False,790.0,136.0,420000,380000,True
+Tempelhof-Schöneberg,155,Halker Zeile 137-149,Annedore-Leber-Schule,Mensa,2041-2045,False,366.0,9.0,60000,40000,True
+Tempelhof-Schöneberg,188,Halker Zeile 137-149,Annedore-Leber-Schule,Mobile Klassen,2041-2045,False,324.0,28.0,2010000,440000,True
+Tempelhof-Schöneberg,55,Kurfürstenstr. 53-54,Luise-Henriette-Schule (Übergangsschule),Schulgebäude,2026-2030,False,4270.0,707.0,8540000,1900000,True
+Tempelhof-Schöneberg,56,Elßholzstr. 34-37,Sophie-Scholl-Schule,Schulgebäude,2031-2035,True,12814.0,1403.0,19560000,3570000,True
+Tempelhof-Schöneberg,57,Hohenstaufenstr. 47-49,Georg-von-Giesche-Schule / VHS / Scharmützelsee-Schule,Schulgebäude,2031-2035,True,8047.0,950.0,11850000,2520000,True
+Tempelhof-Schöneberg,131,Hohenstaufenstr. 47-49,Georg-von-Giesche-Schule / VHS / Scharmützelsee-Schule,Schulgebäude,2036-2040,True,4156.0,307.0,4730000,1150000,True
+Tempelhof-Schöneberg,58,Boelckestr. 58-60,Tempelherren Schule,Schulgebäude,2031-2035,False,10676.0,1157.0,11880000,4190000,True
+Tempelhof-Schöneberg,89,Boelckestr. 58-60,Tempelherren Schule,Sporthalle-alt,2031-2035,False,475.0,187.0,690000,410000,True
+Tempelhof-Schöneberg,127,Boelckestr. 58-60,Tempelherren Schule,Sporthalle-neu,2036-2040,False,1047.0,167.0,690000,690000,False
+Tempelhof-Schöneberg,59,Am Hellespont 4-6,Carl-Sonnenschein-Schule,Sporthalle,2031-2035,False,820.0,214.0,1110000,500000,True
+Tempelhof-Schöneberg,146,Am Hellespont 4-6,Carl-Sonnenschein-Schule,Hort/JFE,2041-2045,False,651.0,31.0,140000,120000,True
+Tempelhof-Schöneberg,169,Am Hellespont 4-6,Carl-Sonnenschein-Schule,Mobile Klassen,2041-2045,False,662.0,53.0,740000,410000,True
+Tempelhof-Schöneberg,180,Am Hellespont 4-6,Carl-Sonnenschein-Schule,Schulgebäude,2041-2045,True,2312.0,531.0,1670000,1670000,False
+Tempelhof-Schöneberg,60,Hauptstr. 41-42,Museen Tempelhof-Schöneberg,Hauptgebäude,2031-2035,True,1342.0,223.0,570000,570000,False
+Tempelhof-Schöneberg,61,Alt-Mariendorf 43,Musikschule / Heimatmuseum,Heimatmuseum/Musikschule,2031-2035,False,963.0,147.0,370000,370000,False
+Tempelhof-Schöneberg,62,Hauptstr. 40,"Mittelpunktbibliothek Schöneberg ""Theodor-Heuß-Bibliothek""",Theodor-Heuss-Bücherei,2031-2035,False,1468.0,231.0,940000,940000,False
+Tempelhof-Schöneberg,63,Barbarossaplatz 5,Grundschule Am Barbarossaplatz,07G18 GS am Barbarossaplatz + Albert-Einstein-VHS,2031-2035,True,6728.0,569.0,5560000,2220000,True
+Tempelhof-Schöneberg,64,Grunewaldstr. 6-7,"Musikschule / VHS-Kunst ""Kunst am Kleistpark""",Haus,2031-2035,True,1669.0,255.0,660000,660000,False
+Tempelhof-Schöneberg,65,Schmargendorfer Str. 18,Jugendfreizeitstätte - Die Burg,"""Jugendheim """"Die Burg""""""",2031-2035,True,992.0,134.0,310000,310000,False
+Tempelhof-Schöneberg,66,Holzmannstr. 7,Marianne-Cohn-Schule,07S04-Marianne-Cohn-Schule,2031-2035,False,3705.0,382.0,6360000,3010000,True
+Tempelhof-Schöneberg,67,Prechtlstr. 21-23,Kiepert-Schule,Hort-Altbau,2031-2035,False,629.0,82.0,1310000,440000,True
+Tempelhof-Schöneberg,68,Prechtlstr. 21-23,Kiepert-Schule,Hort-Neubau,2031-2035,False,611.0,63.0,890000,400000,True
+Tempelhof-Schöneberg,73,Prechtlstr. 21-23,Kiepert-Schule,Schulgebäude,2031-2035,False,2108.0,831.0,4890000,2060000,True
+Tempelhof-Schöneberg,92,Prechtlstr. 21-23,Kiepert-Schule,Sporthalle,2031-2035,False,756.0,228.0,1030000,510000,True
+Tempelhof-Schöneberg,69,Schulenburgring 7-11,Schule auf dem Tempelhofer Feld,Mobile Klassen,2031-2035,False,612.0,59.0,1060000,420000,True
+Tempelhof-Schöneberg,87,Schulenburgring 7-11,Schule auf dem Tempelhofer Feld,Schulgebäude,2031-2035,False,2262.0,517.0,4270000,1890000,True
+Tempelhof-Schöneberg,111,Schulenburgring 7-11,Schule auf dem Tempelhofer Feld,Sporthalle,2036-2040,False,957.0,185.0,600000,530000,True
+Tempelhof-Schöneberg,70,Kolonnenstr. 30-30a,Havelland-Schule,Schulgebäude,2031-2035,False,3353.0,738.0,1990000,1240000,True
+Tempelhof-Schöneberg,160,Kolonnenstr. 30-30a,Havelland-Schule,Mensa,2041-2045,False,1332.0,27.0,550000,140000,True
+Tempelhof-Schöneberg,71,Mellener Str. 38-42,Käthe-Kollwitz-Schule,Schulgebäude,2031-2035,False,3775.0,833.0,2590000,1660000,True
+Tempelhof-Schöneberg,74,Goßlerstr. 13-15,Paul-Natorp-Schule,Schulgebäude,2031-2035,False,4875.0,659.0,2590000,2110000,True
+Tempelhof-Schöneberg,135,Goßlerstr. 13-15,Paul-Natorp-Schule,Sporthalle,2036-2040,True,336.0,42.0,100000,100000,False
+Tempelhof-Schöneberg,75,Rehagener Str. 35-37,Ulrich-von-Hutten-Schule,Schulgebäude,2031-2035,False,7220.0,792.0,2800000,1940000,True
+Tempelhof-Schöneberg,80,Reglinstr. 29,Lindenhof Schule,Sporthalle und Klassen Teil B,2031-2035,False,990.0,347.0,2010000,900000,True
+Tempelhof-Schöneberg,137,Reglinstr. 29,Lindenhof Schule,Schulgebäude Teil A,2036-2040,True,1128.0,128.0,1440000,380000,True
+Tempelhof-Schöneberg,81,Welserstr. 16-22,Finow-Schule,Schulgebäude,2031-2035,False,3907.0,552.0,3210000,2600000,True
+Tempelhof-Schöneberg,82,Berchtesgadener Str. 10-11,Löcknitz-Schule,Sporthalle,2031-2035,False,713.0,237.0,1040000,520000,True
+Tempelhof-Schöneberg,90,Berchtesgadener Str. 10-11,Löcknitz-Schule,Schulgebäude,2031-2035,True,2620.0,403.0,3390000,920000,True
+Tempelhof-Schöneberg,143,Berchtesgadener Str. 10-11,Löcknitz-Schule,Mobile Klassen,2036-2040,False,400.0,71.0,460000,330000,True
+Tempelhof-Schöneberg,84,Lauterstr. 41-42,Friedrich-Bergius-Schule,Sporthalle,2031-2035,False,575.0,241.0,1330000,540000,True
+Tempelhof-Schöneberg,88,Domnauer Str. 41,Werkhof,Geb.B (Büro),2031-2035,False,336.0,211.0,490000,490000,False
+Tempelhof-Schöneberg,171,Domnauer Str. 41,Werkhof,Geb.A (Werkstätte),2041-2045,False,774.0,51.0,530000,530000,False
+Tempelhof-Schöneberg,172,Domnauer Str. 41,Werkhof,Geb.C (Wagenhalle),2041-2045,False,1184.0,59.0,720000,720000,False
+Tempelhof-Schöneberg,91,Königstr. 32,Mascha-Kaleko-Schule,Schulgebäude,2031-2035,False,2133.0,351.0,2990000,960000,True
+Tempelhof-Schöneberg,125,Königstr. 32,Mascha-Kaleko-Schule,Doppelsporthalle,2036-2040,False,916.0,162.0,1730000,640000,True
+Tempelhof-Schöneberg,151,Königstr. 32,Mascha-Kaleko-Schule,Mobile Klassen,2041-2045,False,921.0,106.0,1110000,600000,True
+Tempelhof-Schöneberg,93,Vorarlberger Damm 33,Sportanlage,Umkleidegebäude,2031-2035,False,965.0,357.0,750000,750000,False
+Tempelhof-Schöneberg,94,Lutherstr. 18,Schulpraktisches Seminar,ehem. Kita-Altbau,2031-2035,False,492.0,142.0,1530000,260000,True
+Tempelhof-Schöneberg,161,Lutherstr. 18,Schulpraktisches Seminar,ehem. Kita-Neubau,2041-2045,False,763.0,58.0,820000,280000,True
+Tempelhof-Schöneberg,95,Domagkstr. 3-5,Diakonisches Werk Tempelhof-Schöneberg e.V (Schulfürsorge),Dienstgebäude,2031-2035,False,704.0,207.0,530000,530000,False
+Tempelhof-Schöneberg,96,Friedrich-Wilhelm-Str. 72-74,Maria-Montessori-Schule,Schulgebäude,2031-2035,True,3580.0,424.0,3880000,990000,True
+Tempelhof-Schöneberg,98,Pöppelmannstr. 2,Prignitz-Schule,Schulgebäude,2031-2035,False,3964.0,424.0,7170000,1840000,True
+Tempelhof-Schöneberg,152,Pöppelmannstr. 2,Prignitz-Schule,Sporthalle,2041-2045,False,963.0,99.0,1810000,760000,True
+Tempelhof-Schöneberg,101,Welserstr. 21-23,Gesundheitsamt,Hort,2036-2040,False,861.0,282.0,600000,600000,False
+Tempelhof-Schöneberg,102,Dielingsgrund 35,Schule am Dielingsgrund,Schulgebäude,2036-2040,False,2998.0,450.0,4420000,1800000,True
+Tempelhof-Schöneberg,183,Dielingsgrund 35,Schule am Dielingsgrund,Sporthalle,2041-2045,False,870.0,163.0,1160000,780000,True
+Tempelhof-Schöneberg,103,Manteuffelstr. 63,Grünflächenamt,Dienstgebäude,2036-2040,False,356.0,83.0,170000,170000,False
+Tempelhof-Schöneberg,129,Manteuffelstr. 63,Grünflächenamt,ehemalige Fahrzeughalle,2036-2040,False,270.0,36.0,90000,90000,False
+Tempelhof-Schöneberg,104,Kurmärkische Str. 1-3,Familienfürsorge,Freier Träger,2036-2040,False,579.0,112.0,250000,250000,False
+Tempelhof-Schöneberg,105,Hessenring 47,Jugendfreizeiteinrichtung - Jugi-hessenring,Jugendfreizeitheim,2036-2040,False,686.0,209.0,300000,300000,False
+Tempelhof-Schöneberg,106,Körtingstr. 45,Ikarus-Schule,Schulgebäude,2036-2040,False,3018.0,466.0,4760000,1990000,True
+Tempelhof-Schöneberg,158,Körtingstr. 45,Ikarus-Schule,Sporthalle,2041-2045,False,931.0,122.0,1160000,720000,True
+Tempelhof-Schöneberg,170,Körtingstr. 45,Ikarus-Schule,Mobile Klassen,2041-2045,False,611.0,58.0,900000,420000,True
+Tempelhof-Schöneberg,107,Marconistr. 4,Rudolf-Hildebrand-Schule,ehem. Kita,2036-2040,False,802.0,120.0,270000,270000,False
+Tempelhof-Schöneberg,108,Monumentenstr. 13c,Sportplatz,Gymnastikhalle,2036-2040,False,372.0,75.0,190000,190000,False
+Tempelhof-Schöneberg,109,Markgrafenstr. 19-24,Sportplatz,Sportplatz,2036-2040,False,827.0,168.0,640000,640000,False
+Tempelhof-Schöneberg,110,Marienfelder Allee 107-109,Stadtteilbibliothek Marienfelde und Jugendfreizeiteinrichtung,Jugendfreizeiteinrichtung,2036-2040,False,846.0,217.0,470000,470000,False
+Tempelhof-Schöneberg,112,John-F.-Kennedy-Platz,Rathaus Schöneberg,Rathaus Schöneberg,2036-2040,True,40709.0,1487.0,86660000,8660000,True
+Tempelhof-Schöneberg,113,Tempelhofer Weg 62,Teske-Schule,Schulgebäude,2036-2040,True,6250.0,545.0,10650000,1930000,True
+Tempelhof-Schöneberg,114,Bosestr. 21,Friedrich-Ebert-Sportanlage,Umkleidegebäude+HM,2036-2040,False,233.0,100.0,350000,350000,False
+Tempelhof-Schöneberg,181,Bosestr. 21,Friedrich-Ebert-Sportanlage,Sporthalle,2041-2045,False,1467.0,476.0,1150000,1150000,False
+Tempelhof-Schöneberg,117,Perelplatz 6-9,Friedrich-Bergius-Schule,Schulgebäude,2036-2040,True,4805.0,412.0,8220000,1480000,True
+Tempelhof-Schöneberg,118,Geßlerstr. 11-12,Interkultureles Haus,Haus,2036-2040,False,749.0,168.0,330000,330000,False
+Tempelhof-Schöneberg,119,Erbendorfer Weg 15 (142653),Marienfelder-Schule,Hort,2036-2040,False,635.0,201.0,1780000,610000,True
+Tempelhof-Schöneberg,120,Reißeckstr. 14,Friedhof,Verwaltung,2036-2040,False,357.0,43.0,140000,140000,False
+Tempelhof-Schöneberg,138,Reißeckstr. 14,Friedhof,Feierhalle,2036-2040,False,1887.0,104.0,570000,570000,False
+Tempelhof-Schöneberg,121,Tirschenreuther Ring 69,Marienfelder-Schule,Schulgebäude,2036-2040,False,3381.0,531.0,6990000,2920000,True
+Tempelhof-Schöneberg,164,Tirschenreuther Ring 69,Marienfelder-Schule,Sporthalle,2041-2045,False,1282.0,117.0,1610000,790000,True
+Tempelhof-Schöneberg,122,Machonstr. 54,Eckener-Schule / Deutsch-Skandinavische Gemeinschaftsschule,Sporthalle und Sprachtherapie,2036-2040,False,884.0,120.0,330000,330000,False
+Tempelhof-Schöneberg,189,Machonstr. 54,Eckener-Schule / Deutsch-Skandinavische Gemeinschaftsschule,Schulgebäude,2041-2045,False,1803.0,296.0,810000,810000,False
+Tempelhof-Schöneberg,123,Lutherstr. 30,Carl-Zeiss-Schule,Sporthalle,2036-2040,False,1907.0,308.0,4650000,1440000,True
+Tempelhof-Schöneberg,126,Friedenstr. 23-25,Rudolf-Hildebrand-Schule,Schulgebäude mit Sporthalle,2036-2040,True,5819.0,419.0,6570000,1720000,True
+Tempelhof-Schöneberg,147,Friedenstr. 23-25,Rudolf-Hildebrand-Schule,Mobile Klassen,2041-2045,False,390.0,74.0,610000,360000,True
+Tempelhof-Schöneberg,128,Tirschenreuther Ring 48,Gustav-Heinemann-Schule,Sporthalle,2036-2040,False,1913.0,298.0,3520000,1450000,True
+Tempelhof-Schöneberg,130,Kurfürstenstr. 42,Jugendfreizeiteinrichtung,Jugendfreizeiteinrichtung,2036-2040,False,466.0,86.0,210000,210000,False
+Tempelhof-Schöneberg,132,Königstr. 15,Gesundheitsamt,Dienstgebäude,2036-2040,False,1211.0,140.0,620000,620000,False
+Tempelhof-Schöneberg,134,Rubensstr. 63,Friedenauer Gemeinschaftsschule,Schulgebäude,2036-2040,True,6483.0,297.0,9980000,1600000,True
+Tempelhof-Schöneberg,136,Geisbergstr. 3-5,Finow-Schule,Sporthalle,2036-2040,False,1373.0,171.0,1840000,1170000,True
+Tempelhof-Schöneberg,140,Barnetstr. 11,Gemeinschaftshaus Lichtenrade,Gemeinschaftshaus Lichtenrade,2036-2040,False,5547.0,292.0,1590000,1590000,False
+Tempelhof-Schöneberg,142,Götzstr. 8-12,Eva-Maria-Buch-Hauptbibliothek,Bibliothek Hauptbibliothek Eva-Maria-Buch,2036-2040,False,2761.0,197.0,1600000,1600000,False
+Tempelhof-Schöneberg,144,Kolonnenstraße 29a,Havelland-Schule,Sporthalle,2036-2040,False,1965.0,58.0,580000,210000,True
+Tempelhof-Schöneberg,148,Briesingstr. 23-27,Ulrich-von-Hutten-Schule,Sporthalle,2041-2045,False,2337.0,54.0,680000,250000,True
+Tempelhof-Schöneberg,150,Monumentenstr. 13d,Robert-Blum-Schule,Sporthalle,2041-2045,False,1330.0,182.0,1030000,1030000,False
+Tempelhof-Schöneberg,154,Erbendorfer Weg 13,Marienfelder-Schule,Sporthalle,2041-2045,False,1515.0,181.0,1260000,1080000,True
+Tempelhof-Schöneberg,184,Erbendorfer Weg 13,Marienfelder-Schule,Schulgebäude,2041-2045,False,4266.0,293.0,3830000,2270000,True
+Tempelhof-Schöneberg,157,Boelckestr. 102,"Seniorenfreizeitstätte ""Mireille Mathieu""","""Sen. Freizeitstätte """"Mireille Mathieu""""""",2041-2045,False,405.0,51.0,240000,240000,False
+Tempelhof-Schöneberg,159,Tirschenreuther Ring 67,Jugenfreizeiteinrichtung - haus of fun,Jugendfreizeiteinrichtung,2041-2045,False,598.0,91.0,690000,450000,True
+Tempelhof-Schöneberg,162,Waldsassener Str. 62,Gustav-Heinemann-Schule,Haus-1,2041-2045,False,2782.0,155.0,3370000,930000,True
+Tempelhof-Schöneberg,163,Kaiserstr. 126,Gesundheitsamt,JGD,2041-2045,False,528.0,56.0,350000,350000,False
+Tempelhof-Schöneberg,165,Geisbergstr. 3,Finow-Schule,Erweiterungsbau,2041-2045,False,1659.0,91.0,2010000,840000,True
+Tempelhof-Schöneberg,166,Luitpoldstr. 38,Werbellinsee-Schule,Schulgebäude,2041-2045,False,7221.0,302.0,4570000,3260000,True
+Tempelhof-Schöneberg,167,Barnetstr. 12,Carl-Zeiss-Schule,Schulgebäude,2041-2045,False,8417.0,150.0,1470000,1180000,True
+Tempelhof-Schöneberg,174,Münchener Str. 49-52,Georg-von-Giesche-Schule / VHS,Doppelsporthalle,2041-2045,False,3629.0,98.0,1790000,1320000,True
+Tempelhof-Schöneberg,179,Götzstr. 34,Sportplatz mit Turnhalle,Sportplatz / Sporthalle,2041-2045,False,722.0,30.0,770000,770000,False
+Tempelhof-Schöneberg,182,Burgemeisterstr. 68,Maria-Montessori-Schule,Sporthalle,2041-2045,False,1012.0,84.0,800000,770000,True
